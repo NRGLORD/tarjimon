@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mening Tarjimonim</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="container">
+        <h1>Onlayn Tarjimon</h1>
+        
+        <div class="row">
+            <div class="box">
+                <select id="from-lang">
+                    <option value="en">Ingliz tili</option>
+                    <option value="ru">Rus tili</option>
+                    <option value="uz">O'zbek tili</option>
+                </select>
+                <textarea id="from-text" placeholder="Matnni shu yerga yozing..."></textarea>
+            </div>
+
+            <div class="box">
+                <select id="to-lang">
+                    <option value="uz">O'zbek tili</option>
+                    <option value="en">Ingliz tili</option>
+                    <option value="ru">Rus tili</option>
+                </select>
+                <textarea id="to-text" placeholder="Tarjima bu yerda chiqadi..." readonly></textarea>
+            </div>
+        </div>
+
+        <button id="translate-btn">Tarjima qilish</button>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
